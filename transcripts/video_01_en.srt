@@ -1,0 +1,379 @@
+1
+00:00:00,370 --> 00:00:05,750
+First, download the script and extract it into a separate folder on the desktop.
+
+2
+00:00:06,010 --> 00:00:08,310
+Then right-click it and run it as administrator.
+
+3
+00:00:08,570 --> 00:00:25,330
+When using the script for the first time, a setup wizard will appear.
+
+4
+00:00:25,590 --> 00:00:26,850
+A setup wizard.
+
+5
+00:00:27,110 --> 00:00:30,190
+For Login Mode, choose Automatic Login, then
+
+6
+00:00:30,450 --> 00:00:31,730
+select Multi-instance Mode.
+
+7
+00:00:31,990 --> 00:00:35,310
+The official client supports multiple instances.
+
+8
+00:00:35,570 --> 00:00:39,910
+For the path, select the Path of Exile 2 folder.
+
+9
+00:00:42,220 --> 00:00:48,140
+For example, this is the Path of Exile 2 game client; select this folder.
+
+10
+00:00:50,910 --> 00:00:55,790
+Adding a single account looks like this, easy enough.
+
+11
+00:01:07,300 --> 00:01:11,140
+This is single-account setup; I will show batch import in a moment.
+
+12
+00:01:11,900 --> 00:01:13,440
+Click Next and skip this step.
+
+13
+00:01:14,220 --> 00:01:17,800
+The account we added will appear in the Task List.
+
+14
+00:01:19,080 --> 00:01:22,400
+For multiple accounts, use Account Management — Batch Import.
+
+15
+00:01:22,600 --> 00:01:34,390
+The region can use the default league or a specified league; leave the account settings at their defaults.
+
+16
+00:01:35,150 --> 00:01:37,970
+The account format uses four hyphens in the middle.
+
+17
+00:01:38,990 --> 00:01:40,030
+Then save.
+
+18
+00:01:41,050 --> 00:01:42,590
+Save it to the Task List.
+
+19
+00:01:43,090 --> 00:01:46,170
+Check it and click Enable Selected to enter the game.
+
+20
+00:01:51,920 --> 00:01:54,240
+For Steam, use the single-instance option.
+
+21
+00:01:54,740 --> 00:01:57,300
+Set the Steam game folder.
+
+22
+00:02:02,020 --> 00:02:06,640
+On first use, configure the Currency Stash and skills.
+
+23
+00:02:07,580 --> 00:02:11,460
+After entering the game, pause the selected row.
+
+24
+00:02:17,790 --> 00:02:20,350
+For the central control panel, the central controller and per-IP proxy
+
+25
+00:02:20,750 --> 00:02:23,030
+use one window and one IP; I will cover that separately later.
+
+26
+00:02:30,330 --> 00:02:33,450
+You can adjust this width and height as needed.
+
+27
+00:02:38,220 --> 00:02:40,060
+After entering the game, pause the selected row.
+
+28
+00:02:40,700 --> 00:02:41,980
+Let's configure the stash.
+
+29
+00:02:42,740 --> 00:02:46,420
+The Currency Stash does not need a separate setup; right-click and edit the row.
+
+30
+00:02:49,370 --> 00:02:52,690
+On the Script page, there is a Stash section; this one must be configured.
+
+31
+00:02:53,050 --> 00:02:53,850
+Currency Stash.
+
+32
+00:02:55,370 --> 00:02:57,090
+We do not need to pause it.
+
+33
+00:03:00,990 --> 00:03:03,790
+You do not need to enter the Currency Stash configuration; just right-click
+
+34
+00:03:04,190 --> 00:03:08,230
+and enable the Currency Stash property.
+
+35
+00:03:09,030 --> 00:03:10,750
+Items will be placed there automatically.
+
+36
+00:03:14,130 --> 00:03:19,130
+You can also enable this option to send shards and other small fragments
+
+37
+00:03:19,290 --> 00:03:20,850
+to the Currency Stash.
+
+38
+00:03:21,410 --> 00:03:23,250
+Now read the in-game stash.
+
+39
+00:03:24,650 --> 00:03:28,170
+I have tabs 1, 2, 3, and 4: I set 1 and 2 as Revenue Stash Tabs,
+
+40
+00:03:28,630 --> 00:03:30,470
+3 as the Map Stash,
+
+41
+00:03:30,470 --> 00:03:34,510
+and 4 as the Tablet Stash; configure these as you prefer.
+
+42
+00:03:35,390 --> 00:03:37,430
+Now let's remove one.
+
+43
+00:03:38,350 --> 00:03:41,550
+You can add one as well by entering it yourself.
+
+44
+00:03:42,030 --> 00:03:43,750
+You can type it with the keyboard and mouse.
+
+45
+00:03:44,510 --> 00:03:49,350
+For tabs 3 and 4, save the configuration.
+
+46
+00:03:50,390 --> 00:03:53,790
+The most important point is to avoid duplicate names.
+
+47
+00:03:54,230 --> 00:03:55,030
+Otherwise the workflow will get stuck.
+
+48
+00:03:56,190 --> 00:03:59,310
+The same applies to Guild Stash names.
+
+49
+00:03:59,510 --> 00:04:06,690
+Now open Skill Management.
+
+50
+00:04:07,530 --> 00:04:08,450
+Let's configure a skill.
+
+51
+00:04:11,100 --> 00:04:15,860
+Each season includes many popular build profiles.
+
+52
+00:04:15,980 --> 00:04:18,500
+For example, this is my mapping setup.
+
+53
+00:04:21,100 --> 00:04:22,900
+I'll show you how to create one.
+
+54
+00:04:23,820 --> 00:04:24,220
+The example profile name is unclear in the audio.
+
+55
+00:04:25,100 --> 00:04:25,500
+The following short phrase is unclear in the audio.
+
+56
+00:04:26,580 --> 00:04:27,980
+1. Create an empty profile.
+
+57
+00:04:28,140 --> 00:04:30,860
+2. Import the skills from the in-game Skills Panel with one click.
+
+58
+00:04:31,220 --> 00:04:35,260
+The skills must already be placed in the game; then add them.
+
+59
+00:04:36,140 --> 00:04:38,540
+This mapping setup does not require a core skill.
+
+60
+00:04:38,840 --> 00:04:41,960
+Only one core skill can be assigned.
+
+61
+00:04:42,600 --> 00:04:43,920
+Adding more than one can make the workflow stop.
+
+62
+00:04:44,160 --> 00:04:45,080
+For the core mapping skill,
+
+63
+00:04:45,200 --> 00:04:50,560
+boss skills and combos will be covered in a separate tutorial.
+
+64
+00:04:51,160 --> 00:04:51,800
+Support skills
+
+65
+00:04:51,920 --> 00:04:53,520
+one second equals 1,000 milliseconds.
+
+66
+00:04:53,600 --> 00:04:54,320
+Then we can
+
+67
+00:04:55,680 --> 00:04:57,120
+set the intervals so they do not conflict.
+
+68
+00:04:58,160 --> 00:04:58,680
+1,200.
+
+69
+00:04:59,480 --> 00:05:00,200
+1,500.
+
+70
+00:05:01,720 --> 00:05:02,440
+2,000.
+
+71
+00:05:03,120 --> 00:05:05,160
+Then save.
+
+72
+00:05:05,600 --> 00:05:07,800
+The profile will appear in the skill profiles,
+
+73
+00:05:09,080 --> 00:05:09,920
+the one we just configured.
+
+74
+00:05:10,000 --> 00:05:11,080
+Then save the configuration.
+
+75
+00:05:11,640 --> 00:05:13,360
+Return to the Task List,
+
+76
+00:05:13,680 --> 00:05:15,320
+then enable the selected row.
+
+77
+00:05:16,440 --> 00:05:17,560
+It should work normally.
+
+78
+00:05:20,890 --> 00:05:25,410
+Each season's configuration includes many built-in
+
+79
+00:05:27,370 --> 00:05:28,290
+high-value items.
+
+80
+00:05:29,810 --> 00:05:31,370
+Keep high-value items.
+
+81
+00:05:31,570 --> 00:05:32,850
+Do not pick up
+
+82
+00:05:34,050 --> 00:05:34,930
+low-value items.
+
+83
+00:05:34,930 --> 00:05:36,570
+Many of these rules are built in.
+
+84
+00:05:36,610 --> 00:05:38,850
+If you want to synchronize window configurations,
+
+85
+00:05:38,850 --> 00:05:42,950
+for example, windows 2 and 3 have the same configuration as this one.
+
+86
+00:05:43,710 --> 00:05:44,750
+They use the same mapping profile
+
+87
+00:05:44,750 --> 00:05:46,790
+and the same four flasks.
+
+88
+00:05:47,550 --> 00:05:49,870
+Right-click Edit Window Configuration.
+
+89
+00:05:50,630 --> 00:05:51,390
+Choose Sync.
+
+90
+00:05:51,390 --> 00:05:54,470
+You can sync it
+
+91
+00:05:54,470 --> 00:05:57,030
+to other windows
+
+92
+00:05:59,180 --> 00:06:00,460
+or to the checked windows.
+
+93
+00:06:00,960 --> 00:06:01,740
+Choose Sync to Selected Windows.
+
+94
+00:06:02,240 --> 00:06:03,020
+That is all.
+
+95
+00:06:03,520 --> 00:06:04,020
+Remember to save. Thank you.
