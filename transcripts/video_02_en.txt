@@ -1,0 +1,69 @@
+[1.390 --> 7.270] Hello. I will now explain the fully automatic main-and-alt setup.
+[8.310 --> 9.330] Main account setup.
+[11.560 --> 14.880] I selected two windows; window 2 is the main account.
+[15.140 --> 17.200] Right-click and choose Edit Window Configuration.
+[20.300 --> 25.940] On the Script page, select Main Quest — Follow Party Leader — Automatic (Main Account).
+[27.220 --> 28.240] You can also use manual mode.
+[30.200 --> 31.480] Set it according to your needs.
+[32.240 --> 36.340] For manual mode, configure the main account manually and select manual mode for the alternate account.
+[44.420 --> 45.500] Now open Main Quest settings.
+[46.780 --> 47.560] Basic Settings.
+[48.320 --> 49.600] Enable the party-leader option.
+[49.860 --> 52.160] Automatically disable level reduction in boss areas.
+[52.920 --> 54.720] After that, the process is basically straightforward.
+[55.480 --> 56.000] The campaign should complete.
+[57.780 --> 60.600] Now open Follow Settings. The default value of zero means
+[60.860 --> 61.380] 600.
+[61.880 --> 63.940] That is usually fine. If
+[64.440 --> 67.260] you are worried about crowding, set it to 800 or 1,000.
+[67.780 --> 71.100] Set the follow target level as required.
+[72.080 --> 76.680] Mine is set to level 66, with level 65 for this build.
+[76.940 --> 79.760] After that, it can run maps by itself
+[80.520 --> 81.280] once it reaches that level.
+[82.060 --> 82.580] Then
+[84.360 --> 85.380] open Follow Settings
+[86.160 --> 87.960] and set Party Key Information.
+[89.240 --> 96.140] Enable Online Party. Local party also works, but online party is better because it supports different machines.
+[96.400 --> 98.440] Any machine can join with
+[99.720 --> 100.760] the same key.
+[101.560 --> 105.200] Then the party can be formed.
+[105.720 --> 106.480] This example uses one main and one alternate.
+[107.760 --> 109.560] Set the party size to two.
+[109.800 --> 111.080] For a one-plus-five group, set the party size to six.
+[111.600 --> 112.880] Set the main account as party leader.
+[113.640 --> 115.180] Enable Leader on the main account.
+[115.700 --> 120.560] For the key, choose one yourself.
+[121.080 --> 123.880] Use a unique key. Reusing the same key can cause bugs.
+[125.680 --> 126.180] Any combination of numbers and letters is valid.
+[126.440 --> 128.240] Then
+[131.910 --> 134.470] remember to configure the main account's skills.
+[135.750 --> 137.290] I am using a Witch build here and have configured its skills.
+[138.830 --> 139.850] Now configure the alternate account.
+[140.110 --> 142.410] On the Script page,
+[142.670 --> 153.220] select Main Quest — Follow Party Leader — Automatic (Alternate Account).
+[154.500 --> 158.080] Open Main Quest settings, then Basic Settings, and choose the required class.
+[159.360 --> 161.160] You can set a name prefix or specify a name directly.
+[165.500 --> 167.300] For the alternate account, enable this option.
+[167.700 --> 171.860] Automatic Character Creation.
+[175.060 --> 179.940] Set the remaining options as required.
+[181.100 --> 182.740] The alternate and main accounts must use the same follow level and follow distance.
+[183.620 --> 184.620] Now open Follow Settings and set
+[185.500 --> 187.360] the party key
+[188.740 --> 190.540] information. Then both characters
+[191.460 --> 193.260] must use the same key as the main account.
+[197.810 --> 198.650] Only then can they join the party and operate fully automatically.
+[198.850 --> 202.450] Now for passives.
+[202.970 --> 205.970] You need to have your own
+[207.130 --> 210.010] saved build allocation. Create it and save it after you have a character, then
+[210.730 --> 213.970] copy it to this computer and place it in the configuration file.
+[214.290 --> 216.770] The alternate account will then allocate its passives automatically.
+[218.050 --> 220.370] This is optional; set it as required.
+[220.890 --> 221.810] A separate tutorial will cover passive allocation and skill learning.
+[223.050 --> 223.490] That is all there is to it.
+[224.170 --> 226.330] Then
+[226.730 --> 229.490] start the workflow. The alternate account will
+[230.450 --> 231.850] start from level one and progress through the campaign, while
+[233.010 --> 234.170] the main account carries it through the campaign.
+[234.690 --> 236.610] The main account forms a party with the alternate,
+[237.610 --> 238.250] and everything becomes automatic.
+[241.780 --> 242.260] The final short phrase is unclear in the audio. Thank you.
