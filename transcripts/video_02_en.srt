@@ -1,0 +1,275 @@
+1
+00:00:01,390 --> 00:00:07,270
+Hello. I will now explain the fully automatic main-and-alt setup.
+
+2
+00:00:08,310 --> 00:00:09,330
+Main account setup.
+
+3
+00:00:11,560 --> 00:00:14,880
+I selected two windows; window 2 is the main account.
+
+4
+00:00:15,140 --> 00:00:17,200
+Right-click and choose Edit Window Configuration.
+
+5
+00:00:20,300 --> 00:00:25,940
+On the Script page, select Main Quest — Follow Party Leader — Automatic (Main Account).
+
+6
+00:00:27,220 --> 00:00:28,240
+You can also use manual mode.
+
+7
+00:00:30,200 --> 00:00:31,480
+Set it according to your needs.
+
+8
+00:00:32,240 --> 00:00:36,340
+For manual mode, configure the main account manually and select manual mode for the alternate account.
+
+9
+00:00:44,420 --> 00:00:45,500
+Now open Main Quest settings.
+
+10
+00:00:46,780 --> 00:00:47,560
+Basic Settings.
+
+11
+00:00:48,320 --> 00:00:49,600
+Enable the party-leader option.
+
+12
+00:00:49,860 --> 00:00:52,160
+Automatically disable level reduction in boss areas.
+
+13
+00:00:52,920 --> 00:00:54,720
+After that, the process is basically straightforward.
+
+14
+00:00:55,480 --> 00:00:56,000
+The campaign should complete.
+
+15
+00:00:57,780 --> 00:01:00,600
+Now open Follow Settings. The default value of zero means
+
+16
+00:01:00,860 --> 00:01:01,380
+600.
+
+17
+00:01:01,880 --> 00:01:03,940
+That is usually fine. If
+
+18
+00:01:04,440 --> 00:01:07,260
+you are worried about crowding, set it to 800 or 1,000.
+
+19
+00:01:07,780 --> 00:01:11,100
+Set the follow target level as required.
+
+20
+00:01:12,080 --> 00:01:16,680
+Mine is set to level 66, with level 65 for this build.
+
+21
+00:01:16,940 --> 00:01:19,760
+After that, it can run maps by itself
+
+22
+00:01:20,520 --> 00:01:21,280
+once it reaches that level.
+
+23
+00:01:22,060 --> 00:01:22,580
+Then
+
+24
+00:01:24,360 --> 00:01:25,380
+open Follow Settings
+
+25
+00:01:26,160 --> 00:01:27,960
+and set Party Key Information.
+
+26
+00:01:29,240 --> 00:01:36,140
+Enable Online Party. Local party also works, but online party is better because it supports different machines.
+
+27
+00:01:36,400 --> 00:01:38,440
+Any machine can join with
+
+28
+00:01:39,720 --> 00:01:40,760
+the same key.
+
+29
+00:01:41,560 --> 00:01:45,200
+Then the party can be formed.
+
+30
+00:01:45,720 --> 00:01:46,480
+This example uses one main and one alternate.
+
+31
+00:01:47,760 --> 00:01:49,560
+Set the party size to two.
+
+32
+00:01:49,800 --> 00:01:51,080
+For a one-plus-five group, set the party size to six.
+
+33
+00:01:51,600 --> 00:01:52,880
+Set the main account as party leader.
+
+34
+00:01:53,640 --> 00:01:55,180
+Enable Leader on the main account.
+
+35
+00:01:55,700 --> 00:02:00,560
+For the key, choose one yourself.
+
+36
+00:02:01,080 --> 00:02:03,880
+Use a unique key. Reusing the same key can cause bugs.
+
+37
+00:02:05,680 --> 00:02:06,180
+Any combination of numbers and letters is valid.
+
+38
+00:02:06,440 --> 00:02:08,240
+Then
+
+39
+00:02:11,910 --> 00:02:14,470
+remember to configure the main account's skills.
+
+40
+00:02:15,750 --> 00:02:17,290
+I am using a Witch build here and have configured its skills.
+
+41
+00:02:18,830 --> 00:02:19,850
+Now configure the alternate account.
+
+42
+00:02:20,110 --> 00:02:22,410
+On the Script page,
+
+43
+00:02:22,670 --> 00:02:33,220
+select Main Quest — Follow Party Leader — Automatic (Alternate Account).
+
+44
+00:02:34,500 --> 00:02:38,080
+Open Main Quest settings, then Basic Settings, and choose the required class.
+
+45
+00:02:39,360 --> 00:02:41,160
+You can set a name prefix or specify a name directly.
+
+46
+00:02:45,500 --> 00:02:47,300
+For the alternate account, enable this option.
+
+47
+00:02:47,700 --> 00:02:51,860
+Automatic Character Creation.
+
+48
+00:02:55,060 --> 00:02:59,940
+Set the remaining options as required.
+
+49
+00:03:01,100 --> 00:03:02,740
+The alternate and main accounts must use the same follow level and follow distance.
+
+50
+00:03:03,620 --> 00:03:04,620
+Now open Follow Settings and set
+
+51
+00:03:05,500 --> 00:03:07,360
+the party key
+
+52
+00:03:08,740 --> 00:03:10,540
+information. Then both characters
+
+53
+00:03:11,460 --> 00:03:13,260
+must use the same key as the main account.
+
+54
+00:03:17,810 --> 00:03:18,650
+Only then can they join the party and operate fully automatically.
+
+55
+00:03:18,850 --> 00:03:22,450
+Now for passives.
+
+56
+00:03:22,970 --> 00:03:25,970
+You need to have your own
+
+57
+00:03:27,130 --> 00:03:30,010
+saved build allocation. Create it and save it after you have a character, then
+
+58
+00:03:30,730 --> 00:03:33,970
+copy it to this computer and place it in the configuration file.
+
+59
+00:03:34,290 --> 00:03:36,770
+The alternate account will then allocate its passives automatically.
+
+60
+00:03:38,050 --> 00:03:40,370
+This is optional; set it as required.
+
+61
+00:03:40,890 --> 00:03:41,810
+A separate tutorial will cover passive allocation and skill learning.
+
+62
+00:03:43,050 --> 00:03:43,490
+That is all there is to it.
+
+63
+00:03:44,170 --> 00:03:46,330
+Then
+
+64
+00:03:46,730 --> 00:03:49,490
+start the workflow. The alternate account will
+
+65
+00:03:50,450 --> 00:03:51,850
+start from level one and progress through the campaign, while
+
+66
+00:03:53,010 --> 00:03:54,170
+the main account carries it through the campaign.
+
+67
+00:03:54,690 --> 00:03:56,610
+The main account forms a party with the alternate,
+
+68
+00:03:57,610 --> 00:03:58,250
+and everything becomes automatic.
+
+69
+00:04:01,780 --> 00:04:02,260
+The final short phrase is unclear in the audio. Thank you.
