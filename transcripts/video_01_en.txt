@@ -1,0 +1,95 @@
+[0.370 --> 5.750] First, download the script and extract it into a separate folder on the desktop.
+[6.010 --> 8.310] Then right-click it and run it as administrator.
+[8.570 --> 25.330] When using the script for the first time, a setup wizard will appear.
+[25.590 --> 26.850] A setup wizard.
+[27.110 --> 30.190] For Login Mode, choose Automatic Login, then
+[30.450 --> 31.730] select Multi-instance Mode.
+[31.990 --> 35.310] The official client supports multiple instances.
+[35.570 --> 39.910] For the path, select the Path of Exile 2 folder.
+[42.220 --> 48.140] For example, this is the Path of Exile 2 game client; select this folder.
+[50.910 --> 55.790] Adding a single account looks like this, easy enough.
+[67.300 --> 71.140] This is single-account setup; I will show batch import in a moment.
+[71.900 --> 73.440] Click Next and skip this step.
+[74.220 --> 77.800] The account we added will appear in the Task List.
+[79.080 --> 82.400] For multiple accounts, use Account Management — Batch Import.
+[82.600 --> 94.390] The region can use the default league or a specified league; leave the account settings at their defaults.
+[95.150 --> 97.970] The account format uses four hyphens in the middle.
+[98.990 --> 100.030] Then save.
+[101.050 --> 102.590] Save it to the Task List.
+[103.090 --> 106.170] Check it and click Enable Selected to enter the game.
+[111.920 --> 114.240] For Steam, use the single-instance option.
+[114.740 --> 117.300] Set the Steam game folder.
+[122.020 --> 126.640] On first use, configure the Currency Stash and skills.
+[127.580 --> 131.460] After entering the game, pause the selected row.
+[137.790 --> 140.350] For the central control panel, the central controller and per-IP proxy
+[140.750 --> 143.030] use one window and one IP; I will cover that separately later.
+[150.330 --> 153.450] You can adjust this width and height as needed.
+[158.220 --> 160.060] After entering the game, pause the selected row.
+[160.700 --> 161.980] Let's configure the stash.
+[162.740 --> 166.420] The Currency Stash does not need a separate setup; right-click and edit the row.
+[169.370 --> 172.690] On the Script page, there is a Stash section; this one must be configured.
+[173.050 --> 173.850] Currency Stash.
+[175.370 --> 177.090] We do not need to pause it.
+[180.990 --> 183.790] You do not need to enter the Currency Stash configuration; just right-click
+[184.190 --> 188.230] and enable the Currency Stash property.
+[189.030 --> 190.750] Items will be placed there automatically.
+[194.130 --> 199.130] You can also enable this option to send shards and other small fragments
+[199.290 --> 200.850] to the Currency Stash.
+[201.410 --> 203.250] Now read the in-game stash.
+[204.650 --> 208.170] I have tabs 1, 2, 3, and 4: I set 1 and 2 as Revenue Stash Tabs,
+[208.630 --> 210.470] 3 as the Map Stash,
+[210.470 --> 214.510] and 4 as the Tablet Stash; configure these as you prefer.
+[215.390 --> 217.430] Now let's remove one.
+[218.350 --> 221.550] You can add one as well by entering it yourself.
+[222.030 --> 223.750] You can type it with the keyboard and mouse.
+[224.510 --> 229.350] For tabs 3 and 4, save the configuration.
+[230.390 --> 233.790] The most important point is to avoid duplicate names.
+[234.230 --> 235.030] Otherwise the workflow will get stuck.
+[236.190 --> 239.310] The same applies to Guild Stash names.
+[239.510 --> 246.690] Now open Skill Management.
+[247.530 --> 248.450] Let's configure a skill.
+[251.100 --> 255.860] Each season includes many popular build profiles.
+[255.980 --> 258.500] For example, this is my mapping setup.
+[261.100 --> 262.900] I'll show you how to create one.
+[263.820 --> 264.220] The example profile name is unclear in the audio.
+[265.100 --> 265.500] The following short phrase is unclear in the audio.
+[266.580 --> 267.980] 1. Create an empty profile.
+[268.140 --> 270.860] 2. Import the skills from the in-game Skills Panel with one click.
+[271.220 --> 275.260] The skills must already be placed in the game; then add them.
+[276.140 --> 278.540] This mapping setup does not require a core skill.
+[278.840 --> 281.960] Only one core skill can be assigned.
+[282.600 --> 283.920] Adding more than one can make the workflow stop.
+[284.160 --> 285.080] For the core mapping skill,
+[285.200 --> 290.560] boss skills and combos will be covered in a separate tutorial.
+[291.160 --> 291.800] Support skills
+[291.920 --> 293.520] one second equals 1,000 milliseconds.
+[293.600 --> 294.320] Then we can
+[295.680 --> 297.120] set the intervals so they do not conflict.
+[298.160 --> 298.680] 1,200.
+[299.480 --> 300.200] 1,500.
+[301.720 --> 302.440] 2,000.
+[303.120 --> 305.160] Then save.
+[305.600 --> 307.800] The profile will appear in the skill profiles,
+[309.080 --> 309.920] the one we just configured.
+[310.000 --> 311.080] Then save the configuration.
+[311.640 --> 313.360] Return to the Task List,
+[313.680 --> 315.320] then enable the selected row.
+[316.440 --> 317.560] It should work normally.
+[320.890 --> 325.410] Each season's configuration includes many built-in
+[327.370 --> 328.290] high-value items.
+[329.810 --> 331.370] Keep high-value items.
+[331.570 --> 332.850] Do not pick up
+[334.050 --> 334.930] low-value items.
+[334.930 --> 336.570] Many of these rules are built in.
+[336.610 --> 338.850] If you want to synchronize window configurations,
+[338.850 --> 342.950] for example, windows 2 and 3 have the same configuration as this one.
+[343.710 --> 344.750] They use the same mapping profile
+[344.750 --> 346.790] and the same four flasks.
+[347.550 --> 349.870] Right-click Edit Window Configuration.
+[350.630 --> 351.390] Choose Sync.
+[351.390 --> 354.470] You can sync it
+[354.470 --> 357.030] to other windows
+[359.180 --> 360.460] or to the checked windows.
+[360.960 --> 361.740] Choose Sync to Selected Windows.
+[362.240 --> 363.020] That is all.
+[363.520 --> 364.020] Remember to save. Thank you.
